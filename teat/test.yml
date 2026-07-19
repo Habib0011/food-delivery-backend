@@ -1,0 +1,21 @@
+info:
+  name: test
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: ""
+  body:
+    type: json
+    data: |-
+      {
+        "email":"a"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

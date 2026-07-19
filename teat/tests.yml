@@ -1,0 +1,22 @@
+info:
+  name: tests
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:4000/api/cart/get
+  headers:
+    - name: token
+      value: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhNGZiOWY2MDM5ZGI0YzJiODIyY2UxNiIsImlhdCI6MTc4Mzk1NzMxOH0.qGMZWRyqXwi6VauFj7xA0xTgw7aRB9fsF5ZX41lrV-s
+  body:
+    type: json
+    data: ""
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+​

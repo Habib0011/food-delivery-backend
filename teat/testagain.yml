@@ -1,0 +1,21 @@
+info:
+  name: testagain
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:4000/api/order/userorders
+  headers:
+    - name: token
+      value: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhNGZiOWY2MDM5ZGI0YzJiODIyY2UxNiIsImlhdCI6MTc4NDM4NTUwMn0.mol6EcFGRIWsIGqWKMJ-IsSQIY7sW9x_Z-RBemx6cFo
+  body:
+    type: json
+    data: ""
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
