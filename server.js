@@ -6,6 +6,7 @@ import userRoute from "./routes/userRoute.js"
 import 'dotenv/config.js'
 import cartRouter from "./routes/cartRoutes.js"
 import orderRouter from "./routes/orderRoute.js"
+import adminRoute from "./routes/adminRoute.js";
 
 // app config
 const app = express()
@@ -23,6 +24,8 @@ app.use("/images", express.static("uploads"));
 app.use("/api/user", userRoute)
 app.use("/api/cart", cartRouter)
 app.use("/api/order", orderRouter)
+app.use("/api/admin", adminRoute);
+
 
 
 app.get("/", (req, res) => {
