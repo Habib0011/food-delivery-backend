@@ -36,7 +36,11 @@ const addFood = async (req, res) => {
 const listFood = async (req, res) => {
     try {
 
-        const foods = await foodModel.find({}).lean();;
+        console.time("food-list");
+
+        const foods = await foodModel.find({}).lean();
+
+        console.timeEnd("food-list");
 
         res.status(200).json({
             success: true,
@@ -51,7 +55,8 @@ const listFood = async (req, res) => {
         });
 
     }
-};
+}
+    ;
 
 
 // remove food item
