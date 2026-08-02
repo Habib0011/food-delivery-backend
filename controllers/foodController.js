@@ -36,7 +36,7 @@ const addFood = async (req, res) => {
 const listFood = async (req, res) => {
     try {
 
-        const foods = await foodModel.find({});
+        const foods = await foodModel.find({}).lean();;
 
         res.status(200).json({
             success: true,
